@@ -37,10 +37,9 @@ def handle_all_messages(message):
 ```
 * чтобы создать клавиатуру с кнопками мы используем функцию `InlineKeyboardMarkup` и `InlineKeyboardButton` модуля `types` библиотеки `telebot` 
 ```python
-
-            keyboard = types.InlineKeyboardMarkup()  # создаем клавиатуру с кнопками
-            key_temp = types.InlineKeyboardButton(text='temperature', callback_data=f'temperature_{message.chat.id}')  # кнопка для температуры
-            keyboard.add(key_temp)
+keyboard = types.InlineKeyboardMarkup()  # создаем клавиатуру с кнопками
+key_temp = types.InlineKeyboardButton(text='temperature', callback_data=f'temperature_{message.chat.id}')  # кнопка для температуры
+keyboard.add(key_temp)
 ```
 
 и чтобы клавиатура возникала в чате, мы должны писать 1 важную строку вне всех функций:
